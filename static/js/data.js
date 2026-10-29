@@ -34,9 +34,9 @@ window.PRISM_DATA = (function () {
     { id: "c2r", name: "RoboTwin clean → random", short: "RoboTwin C2R", metric: "Avg. success", unit: "%", lo: 0, hi: 87,
       blurb: "Trained on clean scenes only; score = mean success on clean and fully randomized scenes.",
       scores: { "prismwam-15b": 83.67, prismwam: 70.57, openwam: 69.05, gigabrain: 67.35, "4dwam": 61.65, pi05: 58.35, spatialforcing: 51.97, xwam: 47.9, fastwam: 39.85, starvla: 24.84 } },
-    { id: "dojo", name: "RoboDojo", short: "RoboDojo", metric: "Overall score", unit: "", lo: 0, hi: 41,
+    { id: "dojo", name: "RoboDojo", short: "RoboDojo", metric: "Overall score", unit: "", lo: 0, hi: 43,
       blurb: "Generalization, precision, long-horizon, memory and open-ended tasks.",
-      scores: { vpp2: 39.26, "prismwam-15b": 36.23, dm05: 24.9, prismwam: 25.10, g05: 20.23, xiaomi: 20.07, openwam: 17.18, "4dwam": 12.71, spatialforcing: 12.38, pi05: 11.44, xwam: 7.69, starvla: 6.4, fastwam: 3.48 } },
+      scores: { vpp2: 39.26, "prismwam-15b": 40.79, dm05: 24.9, prismwam: 25.10, g05: 20.23, xiaomi: 20.07, openwam: 17.18, "4dwam": 12.71, spatialforcing: 12.38, pi05: 11.44, xwam: 7.69, starvla: 6.4, fastwam: 3.48 } },
     { id: "libero", name: "LIBERO", short: "LIBERO", metric: "Avg. success", unit: "%", lo: 95.5, hi: 100,
       blurb: "Spatial, Object, Goal and Long suites.",
       scores: { abot: 99.4, prismwam: 99.35, openwam: 99.3, "4dwam": 98.6, spatialforcing: 98.5, fastwam: 97.6, pi05: 96.85, xwam: 96.6, starvla: 96.6 } },
@@ -51,8 +51,8 @@ window.PRISM_DATA = (function () {
 
   // Radar: per-axis range used to normalise; models with a score on every benchmark can be drawn.
   // PrismWAM uses its best model per benchmark (PrismWAM* where reported), as in the paper's Fig. 1c.
-  const RADAR_RANGES = { c2r: [0, 85], dojo: [0, 40], libero: [94, 100], plus: [40, 88], pro: [35, 58] };
-  const PRISM_BEST = { c2r: 83.67, dojo: 36.23, libero: 99.35, plus: 79.44, pro: 54.48 };
+  const RADAR_RANGES = { c2r: [0, 85], dojo: [0, 42], libero: [94, 100], plus: [40, 88], pro: [35, 58] };
+  const PRISM_BEST = { c2r: 83.67, dojo: 40.79, libero: 99.35, plus: 79.44, pro: 54.48 };
 
   // RoboDojo score / success rate (Tables 1 and 4) vs. hours of extra embodied action pretraining.
   // Only models whose pretraining amount the paper states: Table 4 hours, plus StarVLA and FastWAM,
@@ -64,11 +64,11 @@ window.PRISM_DATA = (function () {
     { id: "pi05", score: 11.44, sr: 6.93 },
     { id: "openwam", score: 17.18, sr: 11.92 },
     { id: "prismwam", score: 25.10, sr: 18.55 },
-    { id: "prismwam-15b", score: 36.23, sr: 29.3 },
+    { id: "prismwam-15b", score: 40.79, sr: 33.05 },
   ];
 
   // Table 1: RoboDojo Precision category, progress score (/100)
-  const DOJO_PRECISION = { "prismwam-15b": 39.82, prismwam: 28.70, openwam: 18.45, "4dwam": 18.08, spatialforcing: 17.32, pi05: 12.4, starvla: 9.9, xwam: 6.72, fastwam: 1.96 };
+  const DOJO_PRECISION = { "prismwam-15b": 43.35, prismwam: 28.70, openwam: 18.45, "4dwam": 18.08, spatialforcing: 17.32, pi05: 12.4, starvla: 9.9, xwam: 6.72, fastwam: 1.96 };
 
   // Table 5: real-world successes / trials
   const REAL = [

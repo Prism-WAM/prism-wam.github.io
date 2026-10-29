@@ -428,7 +428,7 @@
       if (!claimed.length || claimed.some((id) => !top.some((b) => b.id === id))) topEl.textContent = `Overall on ${list(top.map((b) => b.short || b.name))}`;
       // the remaining benchmarks, claimed only where PrismWAM really leads the models without embodied action pretraining
       const rest = B.filter((b) => !top.includes(b) && Object.keys(b.scores).every((id) => (M[id] && (M[id].ours || M[id].pre)) || b.scores[id] < bestOf(b)));
-      const lead = (b) => { const id = ours.filter((k) => b.scores[k] != null).sort((x, y) => b.scores[y] - b.scores[x])[0]; return `${b.name} ${f2(b.scores[id])}${id !== "prismwam" && M[id] ? ` (${M[id].name})` : ""}`; };
+      const lead = (b) => { const id = ours.filter((k) => b.scores[k] != null).sort((x, y) => b.scores[y] - b.scores[x])[0]; return `${b.name}${b.id === "dojo" ? " (w/o Agent track)" : ""} ${f2(b.scores[id])}${id !== "prismwam" && M[id] ? ` (${M[id].name})` : ""}`; };
       topEl.closest("li").title = `Highest score of every compared method, including those with embodied action pretraining: ${top.map(lead).join("; ")}.` +
         (rest.length ? ` On ${list(rest.map((b) => b.name))} it is best among methods without embodied action pretraining.` : "");
     }
