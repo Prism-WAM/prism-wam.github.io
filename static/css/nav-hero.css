@@ -124,12 +124,12 @@
   .nav[data-state="solid"][data-tone="dark"] .nav-film:hover { background: #ecebf3; }
 }
 
-/* mid widths: drop the Paper / Code links first (both are also in the overview), so the centred tabs keep
+/* mid widths: drop the arXiv / Code links first (both are also in the overview), so the centred tabs keep
    at least 16px from the actions at every width */
 @media (max-width: 1239.98px) {
-  .nav-paper, .nav-code { display: none; }
+  .nav-arxiv, .nav-code { display: none; }
 }
-/* seven tabs: while Paper / Code show, slightly tighter tabs keep the strip centred and 16px clear of them */
+/* seven tabs: while arXiv / Code show, slightly tighter tabs keep the strip centred and 16px clear of them */
 @media (min-width: 1240px) {
   .nav-tab { padding: 0 10px; }
 }
@@ -355,9 +355,8 @@ html.hero-tint body { background: #070a11; }
 .ov-links .ov-ic svg { position: absolute; inset: 0; width: 100%; height: 100%; transition: opacity .22s, transform .45s var(--ease); }
 .ov-links .ov-ic .ic-b { opacity: 0; transform: scale(.4) rotate(-30deg); }
 .ov-hf .ov-ic .ic-b { width: 128%; height: 128%; inset: -14%; }
-.ov-paper .cut { fill: #fff; } .ov-paper .cut-l { stroke: #fff; }
 .ov-hf .ic-l .hand { fill: var(--paper); } /* the hands sit in front of the face outline */
-.ov-links .ov-paper, .ov-links .ov-cite { --brand: var(--accent-ink); --tint: var(--accent-soft); --glow: rgba(106, 92, 192, .45); }
+.ov-links .ov-cite { --brand: var(--accent-ink); --tint: var(--accent-soft); --glow: rgba(106, 92, 192, .45); }
 .ov-links .ov-arxiv { --brand: #B31B1B; --tint: rgba(179, 27, 27, .06); --glow: rgba(179, 27, 27, .4); }
 .ov-links .ov-code { --brand: #1F2328; --tint: rgba(31, 35, 40, .05); --glow: rgba(31, 35, 40, .45); }
 .ov-links .ov-hf { --brand: #F5B800; --tint: rgba(255, 210, 30, .2); --glow: rgba(240, 160, 0, .45); }
@@ -374,7 +373,6 @@ html.hero-tint body { background: #070a11; }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .ov-links .btn-line:hover::after, .ov-links .btn-line:focus-visible::after { opacity: 1; animation: ov-shine 2.4s .3s var(--ease-io) infinite; }
   .ov-links .btn-line:hover .ic-b, .ov-links .btn-line:focus-visible .ic-b { animation: ov-pop .6s var(--ease) both, var(--idle) var(--idle-t, 1.6s) .6s ease-in-out infinite; }
-  .ov-links .ov-paper { --idle: ov-float; }
   .ov-links .ov-arxiv { --idle: ov-sway; --idle-t: 1.8s; }
   .ov-links .ov-code { --idle: ov-wave; --idle-t: 2s; }
   .ov-links .ov-hf { --idle: ov-hug; --idle-t: 1.2s; }
@@ -385,7 +383,6 @@ html.hero-tint body { background: #070a11; }
 @keyframes ov-shine { from { background-position: 130% 0; } to { background-position: -30% 0; } }
 @keyframes ov-pop { 0% { opacity: 0; transform: scale(.3) rotate(-35deg); } 55% { opacity: 1; transform: scale(1.24) rotate(8deg); }
   80% { transform: scale(.94) rotate(-3deg); } 100% { opacity: 1; transform: none; } }
-@keyframes ov-float { 0%, 100% { transform: none; } 50% { transform: translateY(-2px) rotate(-5deg); } }
 @keyframes ov-sway { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-14deg); } 75% { transform: rotate(14deg); } }
 @keyframes ov-wave { 0%, 60%, 100% { transform: none; } 15% { transform: rotate(-12deg) translateY(-1px); } 30% { transform: rotate(10deg); } 45% { transform: rotate(-5deg); } }
 @keyframes ov-hug { 0%, 100% { transform: none; } 30% { transform: scale(1.16, .9); } 48% { transform: scale(.94, 1.08) translateY(-1.5px); } 65% { transform: none; } }
@@ -412,7 +409,7 @@ html.hero-tint body { background: #070a11; }
 /* phones: Film and BibTeX full width, the four others as an even 2 x 2 grid (never a lone button on a row) */
 @media (max-width: 759.98px) {
   .ov-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 440px; }
-  .ov-watch, .ov-cite { grid-column: 1 / -1; }
+  .ov-watch { grid-column: 1 / -1; }
 }
 
 .ov-tl { margin-top: 28px; }
