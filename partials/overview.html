@@ -5,6 +5,7 @@
     <!-- the title spans the full content width; the text column and the film card sit side by side below it -->
     <header class="ov-head">
       <h2 class="ov-title reveal" id="ov-title"><img class="ov-logo" src="static/img/logo-192.png" width="96" height="96" alt="" decoding="async"><span><span class="ov-brand">PrismWAM</span>: Decoupling State Representations<br class="ov-br"> in World Action Models</span></h2>
+      <p class="ov-venue reveal"><span class="ov-venue-tag"><i aria-hidden="true">🎉</i><span>Accepted to <b>ICLR 2027</b></span></span></p>
       <p class="ov-authors reveal"><span class="ov-au">Tianyu Xin<sup>1*</sup></span>, <span class="ov-au">Wanqi Zhong<sup>1*</sup></span>, <span class="ov-au">Bowen Hu<sup>1</sup></span>, <span class="ov-au">Zhangchi Guo<sup>1</sup></span>, <span class="ov-au">Lijie Wang<sup>1</sup></span>, <span class="ov-au">Yiming Wang<sup>1</sup></span>, <span class="ov-au">Haoran Liao<sup>1</sup></span>, <span class="ov-au">Heyang Yu<sup>1</sup></span>, <span class="ov-au">Xiaoyu Tian<sup>1</sup></span>, <span class="ov-au"><a href="https://research.nvidia.com/person/zhiding-yu" target="_blank" rel="noopener">Zhiding Yu</a><sup>2</sup></span>, <span class="ov-au"><a href="https://yimingli-page.github.io/" target="_blank" rel="noopener">Yiming Li</a><sup>1†</sup></span></p>
       <p class="ov-affil reveal"><span><sup>1</sup>Tsinghua University</span><span><sup>2</sup>NVIDIA</span></p>
       <p class="ov-affil ov-notes reveal"><span><sup>*</sup>Equal contribution</span><span><sup>†</sup>Corresponding author</span></p>
@@ -38,11 +39,12 @@
         <div class="ov-tl reveal">
           <!-- key results: the #1 claim leads full width; numbers and tooltips are refreshed from PRISM_DATA by nav-hero.js -->
           <ul class="ov-stats" aria-label="Key results">
-            <li class="ov-stat ov-stat-rank" title="Highest score of every compared method, including those with embodied action pretraining"><b class="num">#1</b><span data-stat="top1">Overall on <b class="ov-bm" data-bm="c2r">RoboTwin C2R</b></span></li>
-            <li class="ov-stat ov-stat-rank" title="Highest score of every compared method on RoboDojo, excluding the Agent track"><b class="num">#1</b><span>Overall on <b class="ov-bm">RoboDojo</b> <span class="ov-agent">(w/o Agent track)</span></span></li>
+            <li class="ov-stat ov-stat-rank" title="Highest score of every compared method, including those with embodied action pretraining"><b class="num">#1<sup class="ov-fn" aria-hidden="true">‡</sup></b><span data-stat="top1">Overall on <b class="ov-bm" data-bm="c2r">RoboTwin C2R</b></span></li>
+            <li class="ov-stat ov-stat-rank" title="Highest score of every compared method on RoboDojo, excluding the Agent track"><b class="num">#1<sup class="ov-fn" aria-hidden="true">‡</sup></b><span>Overall on <b class="ov-bm">RoboDojo</b> <span class="ov-agent">(w/o Agent track)</span></span></li>
             <li class="ov-stat" title="No extra pretraining with robot-action supervision (π0.5 uses 10,000+ h)."><b>No</b><span>Embodied action pretraining</span></li>
             <li class="ov-stat" title="Pooled out-of-distribution success rate on the real-world tasks, PrismWAM minus OpenWAM"><b class="num" data-stat="ood">+20.0</b><span>Points <b class="ov-k">Real World OOD</b> vs <b class="ov-k">OpenWAM</b></span></li>
           </ul>
+          <p class="note ov-asof"><sup class="ov-fn">‡</sup>As of Oct 24, 2026, PrismWAM ranks #1 on both leaderboards.</p>
         </div>
 
         <div class="ov-tldr reveal">

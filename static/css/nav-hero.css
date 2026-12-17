@@ -324,6 +324,20 @@ html.hero-tint body { background: #070a11; }
 #overview { background: var(--paper); }
 /* row 1: the paper title across the full content width, authors under it */
 .ov-head { margin-bottom: clamp(30px, 3.2vw, 44px); }
+/* venue: a chip between the title and the authors, in the lavender tint of the #1 cards */
+.ov-venue { margin-top: 20px; }
+.ov-venue-tag {
+  display: inline-flex; align-items: center; gap: 9px; height: 40px; padding: 0 16px 0 14px;
+  border: 1px solid rgba(150, 138, 201, .3); border-radius: var(--r-md); background: var(--accent-soft);
+  font-size: 16.5px; line-height: 1; font-weight: 500; color: var(--accent-ink); white-space: nowrap;
+}
+.ov-venue-tag i { flex: none; font-style: normal; font-size: 1.12em; line-height: 1; font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; }
+.ov-venue-tag b { font-weight: 650; letter-spacing: -0.005em; }
+/* the date the leaderboard ranks were read, under the stat cards; ‡ ties it to the two #1 cards */
+.ov-asof { margin-top: 10px; }
+.ov-fn { font-weight: 600; color: var(--accent-ink); }
+.ov-stat-rank > b .ov-fn { margin-left: .06em; font-size: .46em; vertical-align: .95em; line-height: 0; }
+.ov-asof .ov-fn { margin-right: 3px; font-size: .9em; }
 .ov-title {
   font-size: clamp(30px, 3.4vw, 50px); line-height: 1.08; font-weight: 650; letter-spacing: -0.03em;
   text-wrap: balance;
@@ -577,6 +591,8 @@ html.hero-tint body { background: #070a11; }
   #overview { padding-top: 28px; }
   .ov-title { font-size: 25px; line-height: 1.14; }
   .ov-head { margin-bottom: 26px; }
+  .ov-venue { margin-top: 14px; }
+  .ov-venue-tag { height: 34px; padding: 0 13px 0 12px; gap: 8px; font-size: 14.5px; border-radius: var(--r-sm); }
   .ov-authors { margin-top: 12px; font-size: 15.5px; }
   .ov-affil { font-size: 13px; gap: 2px 12px; }
   .ov-links .btn { height: 40px; padding: 0 15px; font-size: 14.5px; }
